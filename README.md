@@ -36,7 +36,8 @@ app/             Streamlit text-to-Cypher assistant
 (:Patient)-[:HAS_SCAN]->(:CTScan)              optional
 (:Patient)-[:SIMILAR_TO {score}]->(:Patient)   added later by the graph algorithms
 ```
-![Graph schema]:(visualisation.png)
+![Graph schema](visualisation.png)
+
 Naming: labels in PascalCase, relationships in UPPER_SNAKE_CASE, properties in snake_case with the unit in the name (`diameter_mm`, `survival_days`). Patient properties are listed in `data/data_dictionary.md`.
 
 ## Setup (everyone)
