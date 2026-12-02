@@ -1,0 +1,855 @@
+scan_id,patient_id,phase_code,phase,tumor_masks,slice_thickness_mm
+527_0,527,0,Precontrast,0,1.3
+527_1,527,1,Arterial,1,0.7
+527_2,527,2,Portal venous,0,5.0
+527_3,527,3,Delayed,0,1.3
+142_0,142,0,Precontrast,0,1.0
+142_1,142,1,Arterial,0,1.0
+142_2,142,2,Portal venous,0,1.0
+142_3,142,3,Delayed,1,1.0
+77_0,77,0,Precontrast,0,1.2
+77_1,77,1,Arterial,1,1.2
+77_2,77,2,Portal venous,0,1.2
+503_0,503,0,Precontrast,0,2.5
+503_1,503,1,Arterial,1,1.25
+503_2,503,2,Portal venous,0,2.5
+503_3,503,3,Delayed,0,2.5
+487_0,487,0,Precontrast,0,2.5
+487_1,487,1,Arterial,0,1.25
+487_2,487,2,Portal venous,3,2.5
+93_0,93,0,Precontrast,0,2.5
+93_1,93,1,Arterial,0,1.25
+93_2,93,2,Portal venous,2,2.5
+118_0,118,0,Precontrast,0,1.5
+118_1,118,1,Arterial,2,0.7
+118_2,118,2,Portal venous,0,1.0
+118_3,118,3,Delayed,0,1.0
+319_0,319,0,Precontrast,0,1.5
+319_1,319,1,Arterial,3,1.5
+319_2,319,2,Portal venous,0,1.5
+319_3,319,3,Delayed,0,1.5
+60_0,60,0,Precontrast,0,2.5
+60_1,60,1,Arterial,0,1.25
+60_2,60,2,Portal venous,1,2.5
+60_3,60,3,Delayed,0,2.5
+326_0,326,0,Precontrast,0,2.0
+326_1,326,1,Arterial,0,1.0
+326_2,326,2,Portal venous,0,1.0
+326_3,326,3,Delayed,2,1.0
+79_0,79,0,Precontrast,0,0.7
+79_1,79,1,Arterial,1,0.7
+79_2,79,2,Portal venous,0,0.7
+34_0,34,0,Precontrast,0,2.5
+34_1,34,1,Arterial,0,1.25
+34_2,34,2,Portal venous,0,2.5
+34_3,34,3,Delayed,1,2.5
+540_0,540,0,Precontrast,0,0.8
+540_1,540,1,Arterial,0,3.0
+540_2,540,2,Portal venous,1,0.8
+540_3,540,3,Delayed,0,5.0
+81_1,81,1,Arterial,1,1.25
+81_2,81,2,Portal venous,0,2.5
+81_3,81,3,Delayed,0,2.5
+350_0,350,0,Precontrast,0,2.5
+350_1,350,1,Arterial,3,1.25
+350_2,350,2,Portal venous,0,2.5
+350_3,350,3,Delayed,0,2.5
+439_1,439,1,Arterial,0,1.25
+439_2,439,2,Portal venous,1,2.5
+439_3,439,3,Delayed,0,2.5
+404_0,404,0,Precontrast,0,2.5
+404_1,404,1,Arterial,1,1.25
+404_2,404,2,Portal venous,0,2.5
+404_3,404,3,Delayed,0,2.5
+537_0,537,0,Precontrast,0,0.8
+537_1,537,1,Arterial,0,0.8
+537_2,537,2,Portal venous,0,5.0
+537_3,537,3,Delayed,1,0.8
+26_1,26,1,Arterial,1,1.5
+26_2,26,2,Portal venous,0,1.5
+26_3,26,3,Delayed,0,1.5
+358_0,358,0,Precontrast,0,5.0
+358_1,358,1,Arterial,2,2.5
+358_2,358,2,Portal venous,0,2.5
+358_3,358,3,Delayed,0,2.5
+56_0,56,0,Precontrast,0,2.5
+56_1,56,1,Arterial,0,1.25
+56_2,56,2,Portal venous,2,2.5
+56_3,56,3,Delayed,0,2.5
+465_0,465,0,Precontrast,0,5.0
+465_1,465,1,Arterial,0,2.5
+465_2,465,2,Portal venous,1,2.5
+465_3,465,3,Delayed,0,2.5
+318_1,318,1,Arterial,0,2.5
+318_2,318,2,Portal venous,1,2.5
+121_0,121,0,Precontrast,0,2.5
+121_1,121,1,Arterial,1,1.25
+121_2,121,2,Portal venous,0,2.5
+121_3,121,3,Delayed,0,2.5
+126_0,126,0,Precontrast,0,1.8
+126_1,126,1,Arterial,0,1.8
+126_2,126,2,Portal venous,0,5.0
+126_3,126,3,Delayed,1,1.8
+111_0,111,0,Precontrast,0,2.5
+111_1,111,1,Arterial,1,1.25
+111_2,111,2,Portal venous,0,2.5
+86_1,86,1,Arterial,0,0.8
+86_2,86,2,Portal venous,1,0.8
+86_3,86,3,Delayed,0,5.0
+394_0,394,0,Precontrast,0,2.5
+394_1,394,1,Arterial,0,2.5
+394_2,394,2,Portal venous,2,2.5
+104_0,104,0,Precontrast,0,1.5
+104_1,104,1,Arterial,4,1.5
+104_2,104,2,Portal venous,0,1.5
+104_3,104,3,Delayed,0,1.5
+16_0,16,0,Precontrast,0,1.0
+16_1,16,1,Arterial,2,1.0
+16_2,16,2,Portal venous,0,1.0
+72_0,72,0,Precontrast,0,2.5
+72_1,72,1,Arterial,1,1.25
+72_2,72,2,Portal venous,0,2.5
+72_3,72,3,Delayed,0,2.5
+80_0,80,0,Precontrast,0,2.5
+80_1,80,1,Arterial,0,1.25
+80_2,80,2,Portal venous,2,2.5
+80_3,80,3,Delayed,0,2.5
+14_0,14,0,Precontrast,0,2.5
+14_1,14,1,Arterial,3,1.25
+14_2,14,2,Portal venous,0,2.5
+119_0,119,0,Precontrast,0,1.5
+119_1,119,1,Arterial,3,1.5
+119_2,119,2,Portal venous,0,1.5
+119_3,119,3,Delayed,0,4.0
+31_0,31,0,Precontrast,0,0.5
+31_1,31,1,Arterial,0,0.5
+31_2,31,2,Portal venous,1,5.0
+31_3,31,3,Delayed,0,0.5
+371_0,371,0,Precontrast,0,2.5
+371_1,371,1,Arterial,1,0.62
+371_2,371,2,Portal venous,0,2.5
+19_0,19,0,Precontrast,0,3.0
+19_1,19,1,Arterial,0,1.0
+19_2,19,2,Portal venous,0,1.0
+19_3,19,3,Delayed,2,1.0
+116_0,116,0,Precontrast,0,1.25
+116_1,116,1,Arterial,5,1.25
+116_2,116,2,Portal venous,0,1.25
+116_3,116,3,Delayed,0,1.25
+88_1,88,1,Arterial,0,1.25
+88_2,88,2,Portal venous,2,2.5
+2_0,2,0,Precontrast,0,2.5
+2_1,2,1,Arterial,2,1.25
+2_2,2,2,Portal venous,0,2.5
+2_3,2,3,Delayed,0,2.5
+63_0,63,0,Precontrast,0,2.5
+63_1,63,1,Arterial,1,1.25
+63_2,63,2,Portal venous,0,2.5
+63_3,63,3,Delayed,0,2.5
+74_0,74,0,Precontrast,0,2.5
+74_1,74,1,Arterial,1,1.25
+74_2,74,2,Portal venous,0,1.25
+74_3,74,3,Delayed,0,1.25
+103_1,103,1,Arterial,5,1.25
+103_2,103,2,Portal venous,0,2.5
+103_3,103,3,Delayed,0,2.5
+437_0,437,0,Precontrast,0,1.2
+437_1,437,1,Arterial,2,1.2
+437_2,437,2,Portal venous,0,5.0
+437_3,437,3,Delayed,0,1.2
+443_0,443,0,Precontrast,0,1.0
+443_1,443,1,Arterial,0,1.0
+443_2,443,2,Portal venous,1,1.25
+443_3,443,3,Delayed,0,1.0
+494_0,494,0,Precontrast,0,2.5
+494_1,494,1,Arterial,0,2.5
+494_2,494,2,Portal venous,3,2.5
+494_3,494,3,Delayed,0,2.5
+525_0,525,0,Precontrast,0,2.5
+525_1,525,1,Arterial,0,1.25
+525_2,525,2,Portal venous,0,2.5
+525_3,525,3,Delayed,1,2.5
+531_0,531,0,Precontrast,0,2.5
+531_1,531,1,Arterial,1,2.5
+531_2,531,2,Portal venous,0,2.5
+531_3,531,3,Delayed,0,2.5
+87_1,87,1,Arterial,0,1.25
+87_2,87,2,Portal venous,5,2.5
+87_3,87,3,Delayed,0,2.5
+360_0,360,0,Precontrast,0,0.8
+360_1,360,1,Arterial,1,0.8
+360_2,360,2,Portal venous,0,0.8
+500_0,500,0,Precontrast,0,1.25
+500_1,500,1,Arterial,2,1.25
+500_2,500,2,Portal venous,0,1.25
+343_0,343,0,Precontrast,0,2.5
+343_1,343,1,Arterial,1,1.25
+343_2,343,2,Portal venous,0,2.5
+343_3,343,3,Delayed,0,2.5
+303_0,303,0,Precontrast,0,2.5
+303_1,303,1,Arterial,1,1.25
+303_2,303,2,Portal venous,0,2.5
+150_0,150,0,Precontrast,0,2.5
+150_1,150,1,Arterial,0,1.25
+150_2,150,2,Portal venous,1,2.5
+150_3,150,3,Delayed,0,2.5
+446_0,446,0,Precontrast,0,1.0
+446_1,446,1,Arterial,3,1.0
+446_2,446,2,Portal venous,0,1.0
+446_3,446,3,Delayed,0,1.0
+367_0,367,0,Precontrast,0,2.5
+367_1,367,1,Arterial,1,1.25
+367_2,367,2,Portal venous,0,2.5
+367_3,367,3,Delayed,0,2.5
+522_0,522,0,Precontrast,0,0.5
+522_1,522,1,Arterial,2,1.0
+522_2,522,2,Portal venous,0,1.0
+522_3,522,3,Delayed,0,1.0
+324_0,324,0,Precontrast,0,2.5
+324_1,324,1,Arterial,1,1.25
+324_2,324,2,Portal venous,0,2.5
+324_3,324,3,Delayed,0,2.5
+351_0,351,0,Precontrast,0,1.5
+351_1,351,1,Arterial,1,1.5
+351_2,351,2,Portal venous,0,1.5
+351_3,351,3,Delayed,0,1.5
+508_0,508,0,Precontrast,0,1.25
+508_1,508,1,Arterial,1,1.25
+508_2,508,2,Portal venous,0,1.25
+508_3,508,3,Delayed,0,1.25
+493_0,493,0,Precontrast,0,1.2
+493_1,493,1,Arterial,0,1.2
+493_2,493,2,Portal venous,0,5.0
+493_3,493,3,Delayed,1,1.2
+29_0,29,0,Precontrast,0,2.5
+29_1,29,1,Arterial,4,1.25
+29_2,29,2,Portal venous,0,2.5
+29_3,29,3,Delayed,0,2.5
+50_1,50,1,Arterial,0,1.25
+50_2,50,2,Portal venous,1,2.5
+50_3,50,3,Delayed,0,2.5
+372_0,372,0,Precontrast,0,2.5
+372_1,372,1,Arterial,1,1.25
+372_2,372,2,Portal venous,0,2.5
+372_3,372,3,Delayed,0,2.5
+438_0,438,0,Precontrast,0,2.5
+438_1,438,1,Arterial,3,1.25
+438_2,438,2,Portal venous,0,2.5
+438_3,438,3,Delayed,0,2.5
+521_0,521,0,Precontrast,0,2.5
+521_1,521,1,Arterial,0,1.25
+521_2,521,2,Portal venous,1,2.5
+521_3,521,3,Delayed,0,2.5
+328_0,328,0,Precontrast,0,1.0
+328_1,328,1,Arterial,0,1.0
+328_2,328,2,Portal venous,0,1.0
+328_3,328,3,Delayed,1,1.0
+369_0,369,0,Precontrast,0,1.25
+369_1,369,1,Arterial,1,1.25
+369_2,369,2,Portal venous,0,2.5
+369_3,369,3,Delayed,0,1.25
+99_1,99,1,Arterial,0,1.25
+99_2,99,2,Portal venous,0,2.5
+99_3,99,3,Delayed,1,2.5
+65_0,65,0,Precontrast,0,1.5
+65_1,65,1,Arterial,0,1.0
+65_2,65,2,Portal venous,3,1.5
+65_3,65,3,Delayed,0,1.0
+491_0,491,0,Precontrast,0,1.0
+491_1,491,1,Arterial,0,1.0
+491_2,491,2,Portal venous,4,1.0
+491_3,491,3,Delayed,0,1.0
+134_1,134,1,Arterial,0,1.25
+134_2,134,2,Portal venous,0,2.5
+134_3,134,3,Delayed,2,2.5
+518_0,518,0,Precontrast,0,1.2
+518_1,518,1,Arterial,3,1.2
+518_2,518,2,Portal venous,0,1.2
+518_3,518,3,Delayed,0,1.2
+135_0,135,0,Precontrast,0,2.5
+135_1,135,1,Arterial,1,1.25
+135_2,135,2,Portal venous,0,1.25
+354_0,354,0,Precontrast,0,5.0
+354_1,354,1,Arterial,1,5.0
+354_2,354,2,Portal venous,0,5.0
+463_0,463,0,Precontrast,0,2.5
+463_1,463,1,Arterial,0,1.25
+463_2,463,2,Portal venous,0,2.5
+463_3,463,3,Delayed,1,2.5
+330_0,330,0,Precontrast,0,0.8
+330_1,330,1,Arterial,0,0.8
+330_2,330,2,Portal venous,1,0.8
+330_3,330,3,Delayed,0,0.8
+169_0,169,0,Precontrast,0,2.5
+169_1,169,1,Arterial,0,1.25
+169_2,169,2,Portal venous,1,2.5
+169_3,169,3,Delayed,0,2.5
+460_0,460,0,Precontrast,0,2.5
+460_1,460,1,Arterial,0,1.25
+460_2,460,2,Portal venous,0,2.5
+460_3,460,3,Delayed,1,2.5
+393_1,393,1,Arterial,0,1.25
+393_2,393,2,Portal venous,0,2.5
+393_3,393,3,Delayed,1,2.5
+466_1,466,1,Arterial,1,1.25
+466_2,466,2,Portal venous,0,2.5
+15_0,15,0,Precontrast,0,2.5
+15_1,15,1,Arterial,0,1.25
+15_2,15,2,Portal venous,1,1.25
+15_3,15,3,Delayed,0,1.25
+304_0,304,0,Precontrast,0,2.5
+304_1,304,1,Arterial,2,2.5
+304_2,304,2,Portal venous,0,2.5
+304_3,304,3,Delayed,0,2.5
+442_0,442,0,Precontrast,0,2.5
+442_1,442,1,Arterial,1,1.25
+442_2,442,2,Portal venous,0,2.5
+139_0,139,0,Precontrast,0,1.5
+139_1,139,1,Arterial,0,1.5
+139_2,139,2,Portal venous,2,1.5
+139_3,139,3,Delayed,0,1.5
+334_0,334,0,Precontrast,0,0.8
+334_1,334,1,Arterial,3,0.8
+334_2,334,2,Portal venous,0,0.8
+334_3,334,3,Delayed,0,0.8
+492_0,492,0,Precontrast,0,1.1
+492_1,492,1,Arterial,1,2.6
+492_2,492,2,Portal venous,0,1.2
+492_3,492,3,Delayed,0,1.1
+363_0,363,0,Precontrast,0,1.0
+363_1,363,1,Arterial,0,1.0
+363_2,363,2,Portal venous,1,1.0
+25_1,25,1,Arterial,0,1.25
+25_2,25,2,Portal venous,3,2.5
+25_3,25,3,Delayed,0,2.5
+46_1,46,1,Arterial,0,1.25
+46_2,46,2,Portal venous,1,2.5
+46_3,46,3,Delayed,0,2.5
+333_0,333,0,Precontrast,0,2.5
+333_1,333,1,Arterial,1,1.25
+333_2,333,2,Portal venous,0,2.5
+333_3,333,3,Delayed,0,2.5
+381_0,381,0,Precontrast,0,1.25
+381_1,381,1,Arterial,2,1.25
+381_2,381,2,Portal venous,0,1.25
+381_3,381,3,Delayed,0,1.25
+380_0,380,0,Precontrast,0,2.5
+380_1,380,1,Arterial,1,1.25
+380_2,380,2,Portal venous,0,2.5
+380_3,380,3,Delayed,0,2.5
+373_0,373,0,Precontrast,0,5.0
+373_1,373,1,Arterial,1,2.5
+373_2,373,2,Portal venous,0,2.5
+373_3,373,3,Delayed,0,2.5
+10_0,10,0,Precontrast,0,2.5
+10_1,10,1,Arterial,0,1.25
+10_2,10,2,Portal venous,1,2.5
+10_3,10,3,Delayed,0,2.5
+385_0,385,0,Precontrast,0,2.5
+385_1,385,1,Arterial,0,1.25
+385_2,385,2,Portal venous,1,2.5
+385_3,385,3,Delayed,0,2.5
+436_0,436,0,Precontrast,0,2.5
+436_1,436,1,Arterial,0,1.25
+436_2,436,2,Portal venous,0,2.5
+436_3,436,3,Delayed,1,2.5
+477_0,477,0,Precontrast,0,5.0
+477_1,477,1,Arterial,2,2.5
+477_2,477,2,Portal venous,0,2.5
+477_3,477,3,Delayed,0,2.5
+168_0,168,0,Precontrast,0,2.5
+168_1,168,1,Arterial,0,1.25
+168_2,168,2,Portal venous,1,2.5
+168_3,168,3,Delayed,0,2.5
+342_0,342,0,Precontrast,0,5.0
+342_1,342,1,Arterial,0,2.5
+342_2,342,2,Portal venous,1,2.5
+342_3,342,3,Delayed,0,2.5
+41_1,41,1,Arterial,0,1.25
+41_2,41,2,Portal venous,0,2.5
+41_3,41,3,Delayed,1,2.5
+450_0,450,0,Precontrast,0,1.25
+450_1,450,1,Arterial,0,1.25
+450_2,450,2,Portal venous,1,2.5
+450_3,450,3,Delayed,0,2.5
+501_0,501,0,Precontrast,2,1.0
+501_1,501,1,Arterial,0,1.0
+501_2,501,2,Portal venous,0,1.0
+501_3,501,3,Delayed,0,1.0
+20_0,20,0,Precontrast,0,0.7
+20_1,20,1,Arterial,2,0.7
+20_2,20,2,Portal venous,0,5.0
+20_3,20,3,Delayed,0,0.7
+484_0,484,0,Precontrast,0,2.5
+484_1,484,1,Arterial,1,1.25
+484_2,484,2,Portal venous,0,2.5
+382_0,382,0,Precontrast,0,0.8
+382_1,382,1,Arterial,3,0.8
+382_2,382,2,Portal venous,0,0.8
+382_3,382,3,Delayed,0,0.8
+375_0,375,0,Precontrast,0,2.0
+375_1,375,1,Arterial,0,1.25
+375_2,375,2,Portal venous,0,0.44
+375_3,375,3,Delayed,1,1.25
+66_0,66,0,Precontrast,0,2.5
+66_1,66,1,Arterial,0,1.25
+66_2,66,2,Portal venous,1,2.5
+66_3,66,3,Delayed,0,2.5
+517_0,517,0,Precontrast,0,5.0
+517_1,517,1,Arterial,1,1.25
+517_2,517,2,Portal venous,0,5.0
+517_3,517,3,Delayed,0,5.0
+533_0,533,0,Precontrast,0,1.25
+533_1,533,1,Arterial,1,1.25
+533_2,533,2,Portal venous,0,1.25
+533_3,533,3,Delayed,0,1.25
+37_1,37,1,Arterial,1,1.25
+37_2,37,2,Portal venous,0,2.5
+37_3,37,3,Delayed,0,2.5
+73_0,73,0,Precontrast,0,2.5
+73_1,73,1,Arterial,1,1.25
+73_2,73,2,Portal venous,0,2.5
+73_3,73,3,Delayed,0,2.5
+337_0,337,0,Precontrast,0,2.5
+337_1,337,1,Arterial,0,1.25
+337_2,337,2,Portal venous,1,2.5
+337_3,337,3,Delayed,0,2.5
+125_0,125,0,Precontrast,0,2.5
+125_1,125,1,Arterial,2,1.25
+125_2,125,2,Portal venous,0,2.5
+125_3,125,3,Delayed,0,2.5
+356_0,356,0,Precontrast,0,0.8
+356_1,356,1,Arterial,0,0.8
+356_2,356,2,Portal venous,2,0.8
+356_3,356,3,Delayed,0,5.0
+85_1,85,1,Arterial,5,0.8
+85_2,85,2,Portal venous,0,0.8
+85_3,85,3,Delayed,0,0.8
+184_0,184,0,Precontrast,0,7.5
+184_1,184,1,Arterial,0,1.25
+184_2,184,2,Portal venous,1,2.5
+184_3,184,3,Delayed,0,2.5
+514_0,514,0,Precontrast,0,1.8
+514_1,514,1,Arterial,0,1.8
+514_2,514,2,Portal venous,1,1.8
+7_0,7,0,Precontrast,0,1.25
+7_1,7,1,Arterial,3,1.25
+7_2,7,2,Portal venous,0,1.25
+7_3,7,3,Delayed,0,1.25
+179_1,179,1,Arterial,3,1.25
+179_2,179,2,Portal venous,0,2.5
+179_3,179,3,Delayed,0,2.5
+462_0,462,0,Precontrast,0,2.5
+462_1,462,1,Arterial,0,1.25
+462_2,462,2,Portal venous,0,2.5
+462_3,462,3,Delayed,1,2.5
+338_0,338,0,Precontrast,0,3.0
+338_1,338,1,Arterial,1,1.0
+338_2,338,2,Portal venous,0,1.0
+338_3,338,3,Delayed,0,1.0
+83_1,83,1,Arterial,5,1.25
+83_2,83,2,Portal venous,0,2.5
+83_3,83,3,Delayed,0,2.5
+45_1,45,1,Arterial,1,1.25
+45_2,45,2,Portal venous,0,2.5
+45_3,45,3,Delayed,0,2.5
+345_0,345,0,Precontrast,0,1.0
+345_1,345,1,Arterial,1,1.0
+345_2,345,2,Portal venous,0,1.0
+345_3,345,3,Delayed,0,1.0
+57_0,57,0,Precontrast,0,5.0
+57_1,57,1,Arterial,0,5.0
+57_2,57,2,Portal venous,0,5.0
+57_3,57,3,Delayed,1,5.0
+405_0,405,0,Precontrast,0,2.5
+405_1,405,1,Arterial,0,1.25
+405_2,405,2,Portal venous,0,2.5
+405_3,405,3,Delayed,1,2.5
+456_0,456,0,Precontrast,0,2.5
+456_1,456,1,Arterial,0,1.25
+456_2,456,2,Portal venous,0,1.25
+456_3,456,3,Delayed,1,1.25
+190_0,190,0,Precontrast,0,2.5
+190_1,190,1,Arterial,1,1.25
+190_2,190,2,Portal venous,0,2.5
+190_3,190,3,Delayed,0,2.5
+61_0,61,0,Precontrast,0,2.5
+61_1,61,1,Arterial,1,2.5
+61_2,61,2,Portal venous,0,2.5
+61_3,61,3,Delayed,0,2.5
+336_0,336,0,Precontrast,0,2.5
+336_1,336,1,Arterial,0,2.5
+336_2,336,2,Portal venous,0,2.5
+336_3,336,3,Delayed,1,1.25
+92_0,92,0,Precontrast,0,2.5
+92_1,92,1,Arterial,1,1.25
+92_2,92,2,Portal venous,0,2.5
+92_3,92,3,Delayed,0,2.5
+36_0,36,0,Precontrast,0,3.75
+36_1,36,1,Arterial,2,2.5
+36_2,36,2,Portal venous,0,1.25
+69_0,69,0,Precontrast,0,2.5
+69_1,69,1,Arterial,1,1.25
+69_2,69,2,Portal venous,0,1.25
+69_3,69,3,Delayed,0,1.25
+399_0,399,0,Precontrast,0,3.0
+399_1,399,1,Arterial,2,3.0
+399_2,399,2,Portal venous,0,3.0
+399_3,399,3,Delayed,0,3.0
+24_0,24,0,Precontrast,0,3.75
+24_1,24,1,Arterial,0,2.5
+24_2,24,2,Portal venous,1,2.5
+146_1,146,1,Arterial,0,1.25
+146_2,146,2,Portal venous,1,2.5
+146_3,146,3,Delayed,0,2.5
+48_0,48,0,Precontrast,0,2.5
+48_1,48,1,Arterial,0,1.25
+48_2,48,2,Portal venous,1,2.5
+310_0,310,0,Precontrast,0,2.5
+310_1,310,1,Arterial,1,1.25
+310_2,310,2,Portal venous,0,2.5
+35_0,35,0,Precontrast,0,0.8
+35_1,35,1,Arterial,1,0.8
+35_2,35,2,Portal venous,0,0.8
+378_3,378,3,Delayed,1,1.0
+440_0,440,0,Precontrast,0,2.5
+440_1,440,1,Arterial,2,1.25
+440_2,440,2,Portal venous,0,2.5
+440_3,440,3,Delayed,0,2.5
+188_0,188,0,Precontrast,0,2.5
+188_1,188,1,Arterial,0,1.25
+188_2,188,2,Portal venous,1,2.5
+188_3,188,3,Delayed,0,2.5
+434_0,434,0,Precontrast,0,2.5
+434_1,434,1,Arterial,0,1.25
+434_2,434,2,Portal venous,3,2.5
+434_3,434,3,Delayed,0,2.5
+42_0,42,0,Precontrast,0,2.5
+42_1,42,1,Arterial,0,1.25
+42_2,42,2,Portal venous,2,2.5
+42_3,42,3,Delayed,0,2.5
+366_0,366,0,Precontrast,0,5.0
+366_1,366,1,Arterial,0,1.25
+366_2,366,2,Portal venous,1,1.25
+366_3,366,3,Delayed,0,5.0
+198_1,198,1,Arterial,1,1.25
+198_2,198,2,Portal venous,0,2.5
+198_3,198,3,Delayed,0,2.5
+349_0,349,0,Precontrast,0,0.8
+349_1,349,1,Arterial,2,0.8
+349_2,349,2,Portal venous,0,5.0
+349_3,349,3,Delayed,0,0.8
+502_0,502,0,Precontrast,0,2.5
+502_1,502,1,Arterial,0,1.25
+502_2,502,2,Portal venous,0,2.5
+502_3,502,3,Delayed,1,2.5
+94_0,94,0,Precontrast,0,1.4
+94_1,94,1,Arterial,3,1.4
+94_2,94,2,Portal venous,0,1.4
+94_3,94,3,Delayed,0,1.4
+84_0,84,0,Precontrast,0,2.5
+84_1,84,1,Arterial,1,1.25
+84_2,84,2,Portal venous,0,2.5
+347_0,347,0,Precontrast,0,0.8
+347_1,347,1,Arterial,2,0.8
+347_2,347,2,Portal venous,0,0.8
+347_3,347,3,Delayed,0,5.0
+193_0,193,0,Precontrast,0,2.5
+193_1,193,1,Arterial,1,2.5
+193_2,193,2,Portal venous,0,2.5
+193_3,193,3,Delayed,0,2.5
+485_0,485,0,Precontrast,0,2.5
+485_1,485,1,Arterial,2,1.25
+485_2,485,2,Portal venous,0,2.5
+485_3,485,3,Delayed,0,2.5
+486_1,486,1,Arterial,2,5.0
+486_2,486,2,Portal venous,0,5.0
+332_0,332,0,Precontrast,0,1.5
+332_1,332,1,Arterial,0,1.5
+332_2,332,2,Portal venous,1,1.5
+332_3,332,3,Delayed,0,1.5
+447_0,447,0,Precontrast,0,5.0
+447_1,447,1,Arterial,1,2.5
+447_2,447,2,Portal venous,0,2.5
+447_3,447,3,Delayed,0,2.5
+469_0,469,0,Precontrast,0,2.5
+469_1,469,1,Arterial,3,1.25
+469_2,469,2,Portal venous,0,2.5
+519_0,519,0,Precontrast,0,5.0
+519_1,519,1,Arterial,3,2.0
+519_2,519,2,Portal venous,0,2.0
+519_3,519,3,Delayed,0,2.0
+102_0,102,0,Precontrast,0,2.5
+102_1,102,1,Arterial,6,1.25
+102_2,102,2,Portal venous,0,2.5
+102_3,102,3,Delayed,0,2.5
+98_0,98,0,Precontrast,0,2.5
+98_1,98,1,Arterial,0,1.25
+98_2,98,2,Portal venous,0,2.5
+98_3,98,3,Delayed,1,2.5
+67_0,67,0,Precontrast,0,2.5
+67_1,67,1,Arterial,0,1.25
+67_2,67,2,Portal venous,1,2.5
+67_3,67,3,Delayed,0,2.5
+112_0,112,0,Precontrast,0,4.0
+112_1,112,1,Arterial,0,1.0
+112_2,112,2,Portal venous,1,2.0
+112_3,112,3,Delayed,0,2.0
+149_0,149,0,Precontrast,0,2.5
+149_1,149,1,Arterial,1,2.5
+149_2,149,2,Portal venous,0,2.5
+149_3,149,3,Delayed,0,2.5
+8_0,8,0,Precontrast,0,1.5
+8_1,8,1,Arterial,1,1.5
+8_2,8,2,Portal venous,0,1.5
+8_3,8,3,Delayed,0,1.5
+453_0,453,0,Precontrast,0,2.5
+453_1,453,1,Arterial,0,1.25
+453_2,453,2,Portal venous,2,2.5
+453_3,453,3,Delayed,0,2.5
+171_0,171,0,Precontrast,0,0.8
+171_1,171,1,Arterial,0,0.8
+171_2,171,2,Portal venous,2,0.8
+171_3,171,3,Delayed,0,3.0
+96_0,96,0,Precontrast,0,2.5
+96_1,96,1,Arterial,1,1.25
+96_2,96,2,Portal venous,0,2.5
+96_3,96,3,Delayed,0,2.5
+167_0,167,0,Precontrast,0,3.0
+167_1,167,1,Arterial,3,1.0
+167_2,167,2,Portal venous,0,1.0
+167_3,167,3,Delayed,0,1.0
+192_0,192,0,Precontrast,0,2.5
+192_1,192,1,Arterial,1,1.25
+192_2,192,2,Portal venous,0,1.25
+192_3,192,3,Delayed,0,1.25
+18_0,18,0,Precontrast,0,2.5
+18_1,18,1,Arterial,0,1.25
+18_2,18,2,Portal venous,1,2.5
+18_3,18,3,Delayed,0,2.5
+54_0,54,0,Precontrast,0,2.5
+54_1,54,1,Arterial,0,1.25
+54_2,54,2,Portal venous,3,2.5
+54_3,54,3,Delayed,0,2.5
+383_0,383,0,Precontrast,0,2.5
+383_1,383,1,Arterial,0,1.25
+383_2,383,2,Portal venous,1,2.5
+383_3,383,3,Delayed,0,2.5
+127_1,127,1,Arterial,4,1.25
+127_2,127,2,Portal venous,0,2.5
+127_3,127,3,Delayed,0,2.5
+89_1,89,1,Arterial,0,1.25
+89_2,89,2,Portal venous,2,2.5
+89_3,89,3,Delayed,0,2.5
+374_0,374,0,Precontrast,0,0.8
+374_1,374,1,Arterial,3,0.8
+390_0,390,0,Precontrast,0,2.5
+390_1,390,1,Arterial,1,1.25
+390_2,390,2,Portal venous,0,2.5
+390_3,390,3,Delayed,0,2.5
+58_0,58,0,Precontrast,0,2.5
+58_1,58,1,Arterial,0,1.25
+58_2,58,2,Portal venous,1,2.5
+58_3,58,3,Delayed,0,2.5
+512_0,512,0,Precontrast,0,2.5
+512_1,512,1,Arterial,1,1.25
+512_2,512,2,Portal venous,0,2.5
+512_3,512,3,Delayed,0,2.5
+91_0,91,0,Precontrast,0,2.5
+91_1,91,1,Arterial,2,1.25
+91_2,91,2,Portal venous,0,2.5
+91_3,91,3,Delayed,0,2.5
+144_0,144,0,Precontrast,0,5.0
+144_1,144,1,Arterial,2,1.25
+144_2,144,2,Portal venous,0,5.0
+144_3,144,3,Delayed,0,5.0
+344_0,344,0,Precontrast,0,3.75
+344_1,344,1,Arterial,1,3.75
+344_2,344,2,Portal venous,0,3.75
+344_3,344,3,Delayed,0,3.75
+452_0,452,0,Precontrast,0,2.0
+452_1,452,1,Arterial,1,0.8
+452_2,452,2,Portal venous,0,0.8
+452_3,452,3,Delayed,0,2.0
+39_0,39,0,Precontrast,0,1.5
+39_1,39,1,Arterial,4,1.5
+39_2,39,2,Portal venous,0,1.5
+39_3,39,3,Delayed,0,1.5
+370_0,370,0,Precontrast,0,2.5
+370_1,370,1,Arterial,3,1.25
+370_2,370,2,Portal venous,0,2.5
+370_3,370,3,Delayed,0,2.5
+339_0,339,0,Precontrast,0,1.0
+339_1,339,1,Arterial,0,1.0
+339_2,339,2,Portal venous,1,1.0
+396_1,396,1,Arterial,2,1.25
+396_2,396,2,Portal venous,0,1.25
+396_3,396,3,Delayed,0,1.25
+455_0,455,0,Precontrast,0,2.5
+455_1,455,1,Arterial,4,1.25
+455_2,455,2,Portal venous,0,2.5
+455_3,455,3,Delayed,0,2.5
+90_0,90,0,Precontrast,0,2.5
+90_1,90,1,Arterial,0,1.25
+90_2,90,2,Portal venous,1,2.5
+90_3,90,3,Delayed,0,2.5
+335_0,335,0,Precontrast,0,2.5
+335_1,335,1,Arterial,2,1.25
+335_2,335,2,Portal venous,0,2.5
+335_3,335,3,Delayed,0,2.5
+38_0,38,0,Precontrast,0,2.5
+38_1,38,1,Arterial,2,1.25
+38_2,38,2,Portal venous,0,2.5
+38_3,38,3,Delayed,0,2.5
+490_0,490,0,Precontrast,0,2.5
+490_1,490,1,Arterial,0,1.25
+490_2,490,2,Portal venous,0,2.5
+490_3,490,3,Delayed,1,1.25
+108_0,108,0,Precontrast,0,2.5
+108_1,108,1,Arterial,0,2.5
+108_2,108,2,Portal venous,1,2.5
+108_3,108,3,Delayed,0,1.25
+43_1,43,1,Arterial,0,1.25
+43_2,43,2,Portal venous,3,2.5
+43_3,43,3,Delayed,0,2.5
+47_1,47,1,Arterial,0,1.25
+47_2,47,2,Portal venous,1,2.5
+47_3,47,3,Delayed,0,2.5
+23_0,23,0,Precontrast,0,2.5
+23_1,23,1,Arterial,0,1.25
+23_2,23,2,Portal venous,1,2.5
+23_3,23,3,Delayed,0,2.5
+115_0,115,0,Precontrast,0,2.5
+115_1,115,1,Arterial,0,1.25
+115_2,115,2,Portal venous,1,2.5
+115_3,115,3,Delayed,0,2.5
+44_0,44,0,Precontrast,0,2.5
+44_1,44,1,Arterial,2,1.25
+44_2,44,2,Portal venous,0,2.5
+44_3,44,3,Delayed,0,2.5
+325_0,325,0,Precontrast,0,0.8
+325_1,325,1,Arterial,0,0.8
+325_2,325,2,Portal venous,1,0.8
+21_0,21,0,Precontrast,0,2.5
+21_1,21,1,Arterial,1,2.5
+21_2,21,2,Portal venous,0,2.5
+114_1,114,1,Arterial,0,1.25
+114_2,114,2,Portal venous,1,2.5
+114_3,114,3,Delayed,0,2.5
+28_0,28,0,Precontrast,0,1.7
+28_1,28,1,Arterial,0,1.7
+28_2,28,2,Portal venous,2,1.7
+95_0,95,0,Precontrast,0,2.0
+95_1,95,1,Arterial,0,0.8
+95_2,95,2,Portal venous,0,0.8
+95_3,95,3,Delayed,1,2.0
+27_0,27,0,Precontrast,0,1.0
+27_1,27,1,Arterial,3,1.0
+27_2,27,2,Portal venous,0,1.0
+27_3,27,3,Delayed,0,1.0
+388_0,388,0,Precontrast,0,2.5
+388_1,388,1,Arterial,1,1.25
+388_2,388,2,Portal venous,0,2.5
+388_3,388,3,Delayed,0,2.5
+496_0,496,0,Precontrast,0,2.5
+496_1,496,1,Arterial,1,1.25
+496_2,496,2,Portal venous,0,2.5
+524_0,524,0,Precontrast,0,2.5
+524_1,524,1,Arterial,1,1.25
+524_2,524,2,Portal venous,0,1.25
+524_3,524,3,Delayed,0,1.25
+474_0,474,0,Precontrast,0,2.0
+474_1,474,1,Arterial,1,0.8
+474_2,474,2,Portal venous,0,0.8
+474_3,474,3,Delayed,0,2.0
+498_0,498,0,Precontrast,0,2.5
+498_1,498,1,Arterial,0,1.25
+498_2,498,2,Portal venous,1,2.5
+13_0,13,0,Precontrast,1,5.0
+13_1,13,1,Arterial,0,2.5
+13_2,13,2,Portal venous,0,2.5
+13_3,13,3,Delayed,0,2.5
+327_0,327,0,Precontrast,0,5.0
+327_1,327,1,Arterial,0,2.5
+327_2,327,2,Portal venous,2,2.5
+327_3,327,3,Delayed,0,2.5
+33_0,33,0,Precontrast,0,2.5
+33_1,33,1,Arterial,5,1.25
+33_2,33,2,Portal venous,0,2.5
+33_3,33,3,Delayed,0,1.25
+368_2,368,2,Portal venous,0,5.0
+368_3,368,3,Delayed,1,5.0
+379_0,379,0,Precontrast,0,2.5
+379_1,379,1,Arterial,0,1.25
+379_2,379,2,Portal venous,1,2.5
+379_3,379,3,Delayed,0,2.5
+458_0,458,0,Precontrast,1,5.0
+458_2,458,2,Portal venous,0,1.5
+165_0,165,0,Precontrast,0,2.5
+165_1,165,1,Arterial,0,2.5
+165_2,165,2,Portal venous,1,2.5
+165_3,165,3,Delayed,0,2.5
+451_0,451,0,Precontrast,0,2.5
+451_1,451,1,Arterial,0,1.25
+451_2,451,2,Portal venous,0,2.5
+451_3,451,3,Delayed,1,2.5
+3_0,3,0,Precontrast,0,1.25
+3_1,3,1,Arterial,0,1.25
+3_2,3,2,Portal venous,1,1.25
+3_3,3,3,Delayed,0,1.25
+53_0,53,0,Precontrast,0,1.0
+53_1,53,1,Arterial,2,1.0
+53_2,53,2,Portal venous,0,1.0
+53_3,53,3,Delayed,0,1.0
+515_0,515,0,Precontrast,0,2.5
+515_1,515,1,Arterial,1,1.25
+515_2,515,2,Portal venous,0,2.5
+515_3,515,3,Delayed,0,2.5
+5_1,5,1,Arterial,0,1.25
+5_2,5,2,Portal venous,1,2.5
+5_3,5,3,Delayed,0,2.5
+510_0,510,0,Precontrast,0,2.5
+510_1,510,1,Arterial,2,1.25
+510_2,510,2,Portal venous,0,2.5
+543_0,543,0,Precontrast,0,2.5
+543_1,543,1,Arterial,1,1.25
+543_2,543,2,Portal venous,0,2.5
+543_3,543,3,Delayed,0,2.5
+483_0,483,0,Precontrast,0,2.5
+483_1,483,1,Arterial,1,1.25
+483_2,483,2,Portal venous,0,2.5
+483_3,483,3,Delayed,0,2.5
+539_0,539,0,Precontrast,0,3.75
+539_1,539,1,Arterial,1,1.25
+539_2,539,2,Portal venous,0,2.5
+539_3,539,3,Delayed,0,2.5
+62_0,62,0,Precontrast,0,3.0
+62_1,62,1,Arterial,1,3.0
+62_2,62,2,Portal venous,0,3.0
+62_3,62,3,Delayed,0,3.0
+158_0,158,0,Precontrast,0,2.5
+158_1,158,1,Arterial,0,1.25
+158_2,158,2,Portal venous,1,2.5
+158_3,158,3,Delayed,0,1.25
+353_0,353,0,Precontrast,0,1.0
+353_1,353,1,Arterial,1,1.0
+353_2,353,2,Portal venous,0,1.0
+353_3,353,3,Delayed,0,1.0
+457_0,457,0,Precontrast,0,2.5
+457_1,457,1,Arterial,1,1.25
+457_2,457,2,Portal venous,0,2.5
+197_0,197,0,Precontrast,0,1.25
+197_1,197,1,Arterial,0,1.25
+197_2,197,2,Portal venous,2,1.25
+315_0,315,0,Precontrast,0,1.25
+315_1,315,1,Arterial,0,1.25
+315_2,315,2,Portal venous,0,1.25
+315_3,315,3,Delayed,2,1.25
+101_0,101,0,Precontrast,0,5.0
+101_1,101,1,Arterial,2,2.5
+101_2,101,2,Portal venous,0,2.5
+101_3,101,3,Delayed,0,2.5
+59_0,59,0,Precontrast,0,5.0
+59_1,59,1,Arterial,0,2.5
+59_2,59,2,Portal venous,1,2.5
+59_3,59,3,Delayed,0,5.0
