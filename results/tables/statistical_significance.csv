@@ -1,0 +1,6 @@
+Clinical_variable,Patients,Test,P_value,Cramers_V,Adjusted_P_value,Significant_unadjusted,Significant_adjusted
+BCLC stage,233,Fisher's exact test,0.018344735245419658,0.16152736443122065,0.07337894098167863,True,False
+Child-Pugh class,233,Fisher's exact test,0.18173362901050932,0.10120276662150059,0.3466107723038782,False,False
+Tumor number,233,Monte Carlo chi-square,0.04056959430405696,0.1671023527382107,0.12170878291217088,True,False
+Tumor size,233,Pearson chi-square,0.012889867910970357,0.19326234053812474,0.06444933955485178,True,False
+AFP level,233,Pearson chi-square,0.1733053861519391,0.12265657429294281,0.3466107723038782,False,False

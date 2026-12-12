@@ -1,0 +1,4 @@
+tumor_size_group,Nonviable,Equivocal,Viable,Total,Nonviable_rate
+Small (<=30 mm),28,7,24,59,47.46
+Medium (31-50 mm),22,7,41,70,31.43
+Large (>50 mm),26,8,70,104,25.0
