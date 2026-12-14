@@ -122,7 +122,7 @@ def main():
                 RETURN count(r) AS deleted
             """, model=MODEL).single()["deleted"]
 
-            print("Previous primary relationships deleted:", deleted)
+            print(f"Previous {MODEL} relationships deleted:", deleted)
 
             # Create one stored relationship per undirected pair.
             result = session.run("""
@@ -174,7 +174,7 @@ def main():
             if verification["total"] != len(rows):
                 raise RuntimeError("Relationship count verification failed.")
 
-        print("\nPRIMARY SIMILARITY GRAPH LOADED SUCCESSFULLY.")
+        print(f"\n{MODEL.upper()} SIMILARITY GRAPH LOADED SUCCESSFULLY.")
 
     finally:
         driver.close()
