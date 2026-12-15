@@ -3,6 +3,8 @@ pandas>=2.0
 openpyxl>=3.1
 neo4j>=5.20
 python-dotenv>=1.0
+streamlit
+google-genai
 
 # Clinical analysis dependencies - Role 2
 matplotlib>=3.10
