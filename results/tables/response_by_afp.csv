@@ -1,0 +1,4 @@
+afp_group,Nonviable,Equivocal,Viable,Total,Nonviable_rate
+Low (<20),49,11,70,130,37.69
+Intermediate (20-399),12,6,30,48,25.0
+High (>=400),15,5,35,55,27.27
