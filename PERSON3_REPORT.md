@@ -343,7 +343,98 @@ These results indicate that the identified communities have different observed c
 
 ---
 
-## 8. Community Stability Analysis
+---
+
+## 8. Baseline Clinical Characterisation of Communities
+
+### 8.1 Objective and methods
+
+In addition to evaluating treatment outcomes, baseline clinical characteristics were compared across the communities identified by the primary and sensitivity models.
+
+The analysis included:
+- BCLC stage (A or B).
+- Child-Pugh class (A or B).
+- Albumin.
+- Bilirubin.
+- International normalised ratio (INR).
+
+The clinical reference data and community assignments were joined using `patient_id`. Each model was analysed separately.
+
+Monte Carlo chi-square tests with 20,000 simulations and fixed margins were used for the categorical variables. Kruskal–Wallis tests were used for continuous variables. Continuous measurements are summarised as median (Q1–Q3).
+
+### 8.2 Primary model
+
+BCLC stage differed across the primary communities (Monte Carlo chi-square = 58.0764, p = 0.00005). Community 95 had the highest proportion of BCLC stage B patients (82.4%), followed by community 96 (54.8%).
+
+Child-Pugh class also differed across communities (Monte Carlo chi-square = 46.9912, p = 0.00005). The highest proportions of Child-Pugh B were observed in community 96 (38.7%) and community 162 (31.8%).
+
+| Community | n | BCLC B (%) | Child-Pugh B (%) | Albumin, median (IQR), g/dL | Bilirubin, median (IQR), mg/dL | INR, median (IQR) |
+|---|---:|---:|---:|---:|---:|---:|
+| 34 | 16 | 0.0 | 6.3 | 4.35 (4.10–4.625) | 0.640 (0.5375–0.7825) | 1.035 (1.00–1.115) |
+| 95 | 17 | 82.4 | 0.0 | 4.00 (3.70–4.30) | 0.880 (0.48–1.36) | 1.15 (1.13–1.20) |
+| 96 | 31 | 54.8 | 38.7 | 3.60 (3.20–3.95) | 1.45 (0.98–2.31) | 1.27 (1.185–1.41) |
+| 125 | 15 | 46.7 | 0.0 | 4.00 (3.75–4.20) | 0.67 (0.425–0.865) | 1.07 (1.00–1.125) |
+| 142 | 15 | 26.7 | 0.0 | 4.40 (4.25–4.60) | 0.42 (0.30–0.695) | 1.05 (1.00–1.115) |
+| 143 | 28 | 25.0 | 0.0 | 4.40 (4.20–4.60) | 0.75 (0.545–1.055) | 1.14 (1.0375–1.17) |
+| 162 | 22 | 18.2 | 31.8 | 3.20 (2.925–3.65) | 1.475 (1.1325–2.0275) | 1.32 (1.26–1.385) |
+| 183 | 43 | 16.3 | 11.6 | 4.00 (3.65–4.30) | 0.70 (0.505–1.095) | 1.08 (1.00–1.16) |
+| 191 | 23 | 8.7 | 4.3 | 3.80 (3.60–4.00) | 0.84 (0.58–1.325) | 1.16 (1.13–1.225) |
+| 217 | 23 | 8.7 | 0.0 | 4.20 (4.025–4.40) | 0.70 (0.50–0.895) | 1.20 (1.09–1.30) |
+
+The continuous variables differed significantly across primary communities:
+
+| Variable | Kruskal–Wallis H | Reported p-value |
+|---|---:|---:|
+| Albumin | 96.9241 | 0.00000* |
+| Bilirubin | 68.9947 | 0.00000* |
+| INR | 85.1890 | 0.00000* |
+
+### 8.3 Sensitivity model
+
+BCLC stage differed across the sensitivity communities (Monte Carlo chi-square = 97.4936, p = 0.00005). The highest proportions of BCLC stage B were observed in community 61 (82.4%), community 95 (80.0%) and community 40 (63.6%).
+
+Child-Pugh class also differed across communities (Monte Carlo chi-square = 75.2538, p = 0.00005). Community 96 had the highest proportion of Child-Pugh B patients (54.8%), followed by community 100 (28.6%).
+
+| Community | n | BCLC B (%) | Child-Pugh B (%) | Albumin, median (IQR), g/dL | Bilirubin, median (IQR), mg/dL | INR, median (IQR) |
+|---|---:|---:|---:|---:|---:|---:|
+| 40 | 22 | 63.6 | 0.0 | 3.95 (3.80–4.15) | 0.705 (0.515–0.96) | 1.115 (1.02–1.175) |
+| 61 | 17 | 82.4 | 5.9 | 4.00 (3.60–4.30) | 1.01 (0.85–1.39) | 1.24 (1.17–1.38) |
+| 95 | 20 | 80.0 | 5.0 | 3.90 (3.675–4.225) | 0.915 (0.5925–1.3825) | 1.155 (1.1225–1.2025) |
+| 96 | 31 | 12.9 | 54.8 | 3.10 (2.95–3.45) | 2.07 (1.325–2.515) | 1.32 (1.22–1.43) |
+| 100 | 7 | 14.3 | 28.6 | 3.50 (3.15–3.95) | 1.52 (1.05–2.0555) | 1.31 (1.09–1.355) |
+| 142 | 17 | 35.3 | 0.0 | 4.40 (4.20–4.50) | 0.55 (0.30–0.72) | 1.03 (1.00–1.11) |
+| 159 | 20 | 0.0 | 5.0 | 4.40 (4.10–4.60) | 0.685 (0.5375–0.9325) | 1.025 (1.00–1.1025) |
+| 191 | 17 | 0.0 | 5.9 | 3.80 (3.60–4.00) | 1.11 (0.64–1.53) | 1.20 (1.14–1.30) |
+| 206 | 36 | 11.1 | 8.3 | 4.10 (3.70–4.30) | 0.61 (0.50–0.905) | 1.085 (1.00–1.145) |
+| 217 | 46 | 10.9 | 0.0 | 4.30 (4.10–4.50) | 0.74 (0.50–1.03) | 1.15 (1.055–1.21) |
+
+The continuous variables differed significantly across sensitivity communities:
+
+| Variable | Kruskal–Wallis H | Reported p-value |
+|---|---:|---:|
+| Albumin | 102.1178 | 0.00000* |
+| Bilirubin | 74.6853 | 0.00000* |
+| INR | 84.4723 | 0.00000* |
+
+\*The script's terminal output displayed these p-values rounded to five decimal places as `0.00000`. This is a rounded display, not a probability equal to zero. The exact values should be taken from the saved CSV outputs if greater numerical precision is required.
+
+### 8.4 Interpretation
+
+Community 96 showed a recurring pattern across both models: lower median albumin, higher median bilirubin and elevated INR. It also had the highest proportion of Child-Pugh B patients in the sensitivity model. In the primary model, community 162 also showed relatively low albumin and higher bilirubin and INR.
+
+The distribution of BCLC stage was not identical across the two models. For example, communities 61 and 95 in the sensitivity model had high proportions of BCLC stage B patients. Community identifiers are model-specific Louvain labels and should not be treated as directly equivalent across models.
+
+### 8.5 Important methodological considerations
+
+These comparisons characterise the detected communities; they do not provide independent validation of the clustering. Albumin, bilirubin and INR were already included in the primary similarity features. The sensitivity model additionally included BCLC stage B and Child-Pugh class B. Therefore, differences in these variables are partly expected from the way the communities were constructed.
+
+The tests are global comparisons across communities. No pairwise post-hoc comparisons or multiple-testing correction were performed. The results are exploratory and do not establish causation or independent predictive value.
+
+The dataset documentation describes albumin in g/L, while the observed values appear consistent with g/dL. The unit must be verified against the original source before clinical interpretation.
+
+---
+
+## 9. Community Stability Analysis
 
 The primary and sensitivity community assignments were compared using:
 
@@ -368,7 +459,7 @@ The community labels themselves cannot be compared directly because Louvain iden
 
 ---
 
-## 9. Interpretation and Key Findings
+## 10. Interpretation and Key Findings
 
 The graph-based analysis identified ten patient communities in both the primary and sensitivity models.
 
@@ -388,7 +479,7 @@ However, this is exploratory analysis and should not be interpreted as a validat
 
 ---
 
-## 10. Limitations
+## 11. Limitations
 
 The following limitations should be considered when interpreting the findings.
 
@@ -430,7 +521,7 @@ The tests assess overall differences across communities. They do not identify wh
 
 ---
 
-## 11. Deliverables and Project Files
+## 12. Deliverables and Project Files
 
 ### 11.1 Main scripts
 
@@ -445,6 +536,7 @@ The tests assess overall differences across communities. They do not identify wh
 | `prepare_sensitivity_outcomes.py` | Prepare sensitivity community outcome data |
 | `analyze_sensitivity_communities.py` | Analyze sensitivity community outcomes |
 | `compare_communities.py` | Compare primary and sensitivity partitions |
+| `analyze_clinical_communities.py` | Compare BCLC stage, Child-Pugh class and liver function markers across communities |
 
 ### 11.2 Handover files for Person 1
 
@@ -468,7 +560,7 @@ The `outputs/` and `outputs/sensitivity/` directories contain Kaplan–Meier plo
 
 ---
 
-## 12. Instructions for Person 1: Neo4j Integration
+## 13. Instructions for Person 1: Neo4j Integration
 
 Person 1 is responsible for importing the handover CSVs into the shared AuraDB.
 
@@ -490,7 +582,7 @@ Person 3 has not written these results to the shared AuraDB.
 
 ---
 
-## 13. Conclusion
+## 14. Conclusion
 
 The graph algorithm component successfully constructed two patient similarity networks, identified ten communities in each model, evaluated clinical outcome differences and compared the stability of community assignments.
 
