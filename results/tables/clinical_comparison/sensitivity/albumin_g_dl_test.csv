@@ -1,0 +1,2 @@
+variable,test,statistic,p_value,patients,communities
+albumin_g_dl,Kruskal-Wallis,102.1178304142387,5.864049553219124e-18,233,10

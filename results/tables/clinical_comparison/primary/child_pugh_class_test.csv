@@ -1,0 +1,2 @@
+variable,test,chi_square,p_value,permutations,patients,communities
+child_pugh_class,Monte Carlo chi-square,46.9911550127467,4.999750012499375e-05,20000,233,10

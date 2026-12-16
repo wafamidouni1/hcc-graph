@@ -1,0 +1,2 @@
+variable,test,statistic,p_value,patients,communities
+inr,Kruskal-Wallis,84.47231880617925,2.0793549928391518e-14,233,10
