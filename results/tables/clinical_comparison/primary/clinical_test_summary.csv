@@ -1,0 +1,6 @@
+variable,test,chi_square,p_value,permutations,patients,communities,statistic
+bclc_stage,Monte Carlo chi-square,58.07638203593099,4.999750012499375e-05,20000.0,233,10,
+child_pugh_class,Monte Carlo chi-square,46.9911550127467,4.999750012499375e-05,20000.0,233,10,
+albumin_g_dl,Kruskal-Wallis,,6.581044296177447e-17,,233,10,96.9241209239642
+bilirubin_mg_dl,Kruskal-Wallis,,2.3965300969763622e-11,,233,10,68.9946905605448
+inr,Kruskal-Wallis,,1.4956636367189896e-14,,233,10,85.1889912215817

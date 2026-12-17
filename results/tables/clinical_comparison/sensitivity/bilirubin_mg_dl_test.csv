@@ -1,0 +1,2 @@
+variable,test,statistic,p_value,patients,communities
+bilirubin_mg_dl,Kruskal-Wallis,74.68526533647115,1.8233404586024845e-12,233,10

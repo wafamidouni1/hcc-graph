@@ -13,3 +13,6 @@ scipy>=1.15
 lifelines>=0.30
 numpy>=1.26
 certifi
+
+# Graph algorithms - Role 3
+scikit-learn>=1.3

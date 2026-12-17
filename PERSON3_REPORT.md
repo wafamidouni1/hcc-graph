@@ -15,7 +15,8 @@ The objectives of this contribution were to:
 3. Identify patient communities using Louvain community detection.
 4. Evaluate differences in clinical outcomes across identified communities.
 5. Compare primary and sensitivity models to assess the stability of community assignments.
-6. Export similarity relationships and community assignments for integration into the shared Neo4j database.
+6. Perform degree centrality and PageRank analysis to identify highly connected patients.
+7. Export similarity relationships, community assignments and analysis results for integration and reporting.
 
 All algorithm development and graph-writing operations described here were performed on the local Neo4j database. The shared AuraDB remains under Person 1's control.
 
@@ -343,8 +344,6 @@ These results indicate that the identified communities have different observed c
 
 ---
 
----
-
 ## 8. Baseline Clinical Characterisation of Communities
 
 ### 8.1 Objective and methods
@@ -459,7 +458,121 @@ The community labels themselves cannot be compared directly because Louvain iden
 
 ---
 
-## 10. Interpretation and Key Findings
+## 10. Patient Centrality Analysis
+
+### 10.1 Objective and methods
+
+Centrality analysis was performed to identify patients occupying highly connected or structurally important positions in the primary and sensitivity patient similarity networks.
+
+Two measures were calculated using Neo4j Graph Data Science (GDS):
+
+- **Degree:** the number of direct similarity connections associated with each patient in the undirected network.
+- **Weighted PageRank:** estimates the structural importance of a patient based on connections to other well-connected patients, using the similarity score as the relationship weight.
+
+Each network was projected and analysed separately. The analysis included all 233 patients in each model.
+
+Temporary relationships containing the similarity weights were used to create separate GDS projections. These temporary relationships and in-memory projections were removed after each analysis. The original `SIMILAR_TO` relationships were preserved.
+
+### 10.2 Primary model results
+
+The primary network contained 233 patients and 860 unique similarity relationships, represented by 1,720 relationships in the undirected GDS projection.
+
+**Top 10 patients by degree**
+
+| Patient ID | Degree | Degree rank |
+|---|---:|---:|
+| 368 | 17 | 1 |
+| 369 | 17 | 1 |
+| 382 | 15 | 3 |
+| 501 | 14 | 4 |
+| 533 | 14 | 4 |
+| 324 | 13 | 6 |
+| 335 | 13 | 6 |
+| 451 | 13 | 6 |
+| 48 | 13 | 6 |
+| 115 | 12 | 10 |
+
+**Top 10 patients by weighted PageRank**
+
+| Patient ID | PageRank | PageRank rank |
+|---|---:|---:|
+| 368 | 2.115581 | 1 |
+| 369 | 2.097826 | 2 |
+| 382 | 1.856755 | 3 |
+| 533 | 1.763932 | 4 |
+| 501 | 1.662675 | 5 |
+| 324 | 1.653048 | 6 |
+| 48 | 1.642391 | 7 |
+| 451 | 1.601981 | 8 |
+| 24 | 1.587529 | 9 |
+| 335 | 1.581884 | 10 |
+
+### 10.3 Sensitivity model results
+
+The sensitivity network contained 233 patients and 863 unique similarity relationships, represented by 1,726 relationships in the undirected GDS projection.
+
+**Top 10 patients by degree**
+
+| Patient ID | Degree | Degree rank |
+|---|---:|---:|
+| 368 | 19 | 1 |
+| 369 | 18 | 2 |
+| 48 | 16 | 3 |
+| 125 | 14 | 4 |
+| 533 | 14 | 4 |
+| 436 | 13 | 6 |
+| 451 | 13 | 6 |
+| 483 | 13 | 6 |
+| 493 | 13 | 6 |
+| 146 | 12 | 10 |
+
+**Top 10 patients by weighted PageRank**
+
+| Patient ID | PageRank | PageRank rank |
+|---|---:|---:|
+| 368 | 2.327223 | 1 |
+| 369 | 2.215342 | 2 |
+| 48 | 1.950466 | 3 |
+| 533 | 1.762481 | 4 |
+| 436 | 1.732543 | 5 |
+| 125 | 1.691739 | 6 |
+| 483 | 1.663325 | 7 |
+| 493 | 1.656082 | 8 |
+| 451 | 1.587412 | 9 |
+| 24 | 1.577989 | 10 |
+
+### 10.4 Interpretation
+
+Patient 368 ranked first in both degree and weighted PageRank in both models. Patient 369 ranked second in PageRank in both networks. Patient 48 also appeared among the leading patients in both models.
+
+The repeated appearance of these patients suggests that they occupy highly connected positions in the similarity networks, including connections to other structurally important patients.
+
+The sensitivity network produced a higher maximum degree and PageRank value than the primary network. However, absolute PageRank scores should not be interpreted as directly comparable measures of clinical importance across separately constructed networks.
+
+Centrality measures describe network structure. They do not establish disease severity, treatment response, survival probability or causal clinical importance. Further clinical evaluation would be required to determine whether highly connected patients have distinctive clinical characteristics or outcomes.
+
+### 10.5 Centrality deliverable
+
+The patient-level centrality results for both models were exported to:
+
+`results/tables/patient_centrality.csv`
+
+The file contains 466 records: 233 patients per model, with the following columns:
+
+- `patient_id`
+- `model`
+- `degree`
+- `degree_rank`
+- `pagerank`
+- `pagerank_rank`
+
+The analysis script is:
+
+`algorithms/analyze_centrality.py`
+
+---
+
+## 11. Interpretation and Key Findings
 
 The graph-based analysis identified ten patient communities in both the primary and sensitivity models.
 
@@ -472,73 +585,83 @@ The following findings emerged:
 5. Overall survival distributions also differed significantly across communities.
 6. The sensitivity model retained significant outcome differences after including BCLC and Child-Pugh indicators.
 7. Primary and sensitivity partitions showed moderate-to-considerable agreement.
+8. Centrality analysis identified patients occupying highly connected positions in both similarity networks, with patient 368 ranking first in degree and PageRank in both models.
 
-Together, these findings suggest that patient similarity communities capture clinically relevant heterogeneity within the study cohort.
+Together, these findings suggest that patient similarity communities capture clinically relevant heterogeneity within the study cohort and that centrality analysis provides an additional description of the network structure.
 
 However, this is exploratory analysis and should not be interpreted as a validated clinical prediction model.
 
 ---
 
-## 11. Limitations
+## 12. Limitations
 
 The following limitations should be considered when interpreting the findings.
 
-### 10.1 Feature weighting
+### 12.1 Feature weighting
 
 Euclidean distance was used after numerical standardization. Binary and categorical indicators may not contribute optimally to mixed-type patient similarity.
 
 A mixed-data distance such as Gower distance could be investigated in future work.
 
-### 10.2 Community size
+### 12.2 Community size
 
 Some communities are relatively small. In particular, sensitivity community 100 contains only seven patients. Estimates based on small groups may be unstable.
 
-### 10.3 Clinical outcome interpretation
+### 12.3 Clinical outcome interpretation
 
 The outcome comparisons are unadjusted. Differences may be influenced by age, disease severity, treatment history or other confounding variables.
 
 Statistical associations do not establish causation.
 
-### 10.4 Survival and progression
+### 12.4 Survival and progression
 
 Progression was evaluated using its binary indicator. The available progression time fields were not used to construct progression-free survival estimates because their censoring and time semantics were not sufficiently established.
 
-### 10.5 Albumin units
+### 12.5 Albumin units
 
 The source data dictionary describes albumin in g/L, whereas observed values appear consistent with g/dL. The units should be verified against the original data source before clinical interpretation.
 
-### 10.6 External validation
+### 12.6 External validation
 
 The analysis was conducted on one cohort of 233 patients. Independent external validation is required before generalizing the results.
 
-### 10.7 Sensitivity analysis
+### 12.7 Sensitivity analysis
 
 The sensitivity model adds BCLC and Child-Pugh indicators, which overlap conceptually with some laboratory and disease-severity features already represented in the primary model. This is a robustness comparison, not a fully independent feature set.
 
-### 10.8 Statistical comparisons
+### 12.8 Statistical comparisons
 
-The tests assess overall differences across communities. They do not identify which specific pairs of communities differ. No pairwise post-hoc comparisons were performed.
+The tests assess overall differences across communities. They do not identify which specific pairs of communities differ. No pairwise post-hoc comparisons or multiple-testing correction were performed.
+
+### 12.9 Centrality interpretation
+
+Degree and PageRank describe structural positions within the similarity networks. They do not directly measure clinical importance or predict patient outcomes.
+
+The centrality rankings are dependent on the selected features, kNN construction, similarity weights and network structure. Further validation would be necessary before assigning clinical significance to highly ranked patients.
 
 ---
 
-## 12. Deliverables and Project Files
+## 13. Deliverables and Project Files
 
-### 11.1 Main scripts
+### 13.1 Main algorithms
+
+The following Person 3 analysis scripts are included in the `algorithms/` directory:
 
 | Script | Purpose |
 |---|---|
-| `prepare_features.py` | Prepare baseline patient features |
-| `validate_features.py` | Validate feature matrix |
-| `build_model_matrices.py` | Generate primary and sensitivity matrices |
-| `build_patient_similarity.py` | Calculate kNN similarity networks |
+| `build_model_matrices.py` | Generate primary and sensitivity feature matrices |
+| `build_patient_similarity.py` | Calculate kNN patient similarity networks |
 | `load_similarity_graph.py` | Load similarity relationships into local Neo4j |
-| `analyze_communities.py` | Analyze primary community outcomes |
-| `prepare_sensitivity_outcomes.py` | Prepare sensitivity community outcome data |
-| `analyze_sensitivity_communities.py` | Analyze sensitivity community outcomes |
-| `compare_communities.py` | Compare primary and sensitivity partitions |
-| `analyze_clinical_communities.py` | Compare BCLC stage, Child-Pugh class and liver function markers across communities |
+| `analyze_communities.py` | Perform primary community outcome analysis |
+| `analyze_sensitivity_communities.py` | Perform sensitivity community outcome analysis |
+| `compare_communities.py` | Compare primary and sensitivity community assignments |
+| `analyze_clinical_communities.py` | Compare BCLC stage, Child-Pugh class and liver function markers |
+| `analyze_centrality.py` | Calculate degree and weighted PageRank centrality |
+| `generate_community_deliverables.py` | Generate the community outcomes table and Kaplan–Meier figure |
 
-### 11.2 Handover files for Person 1
+The original scripts in the `scripts/` directory are retained. The `algorithms/` directory contains copies of the relevant Person 3 analysis scripts for the pull request.
+
+### 13.2 Handover files for Person 1
 
 The folder `handover_person1/` contains:
 
@@ -550,17 +673,50 @@ The folder `handover_person1/` contains:
 
 These files are intended for integration into the shared AuraDB by Person 1.
 
-### 11.3 Additional analysis outputs
+### 13.3 Additional analysis outputs
 
-The `data/processed/` directory contains feature matrices, patient-level outcome exports, community statistics and similarity exports.
+**Primary community outcomes**
 
-The `data/processed/sensitivity/` directory contains sensitivity outcome tables.
+`results/tables/community_outcomes.csv`
 
-The `outputs/` and `outputs/sensitivity/` directories contain Kaplan–Meier plots.
+Contains community-level response counts and percentages, deaths, and Kaplan–Meier median survival estimates for all 233 patients across ten primary communities.
 
+**Primary Kaplan–Meier figure**
+
+`results/figures/km_by_community.png`
+
+Shows overall survival curves for the ten primary communities.
+
+**Sensitivity Kaplan–Meier figure**
+
+`results/figures/sensitivity/km_by_community.png`
+
+Shows overall survival curves for the ten sensitivity communities.
+
+**Patient centrality**
+
+`results/tables/patient_centrality.csv`
+
+Contains degree and weighted PageRank scores and rankings for all 233 patients in both similarity models.
+
+**Sensitivity outcome tables**
+
+`results/tables/sensitivity/`
+
+Contains community-level initial response counts and percentages, progression counts and percentages, survival estimates, and statistical test results for the sensitivity model.
+
+**Baseline clinical comparison tables**
+
+`results/tables/clinical_comparison/primary/`
+
+`results/tables/clinical_comparison/sensitivity/`
+
+Contain BCLC stage and Child-Pugh class distributions, albumin, bilirubin and INR summaries, and corresponding statistical test results for both models.
+
+The `algorithms/` directory contains the main Person 3 analysis scripts. Supporting preprocessing scripts remain in `scripts/`. Intermediate patient-level datasets and processing files are retained locally and are not included in the final results deliverables.
 ---
 
-## 13. Instructions for Person 1: Neo4j Integration
+## 14. Instructions for Person 1: Neo4j Integration
 
 Person 1 is responsible for importing the handover CSVs into the shared AuraDB.
 
@@ -582,14 +738,16 @@ Person 3 has not written these results to the shared AuraDB.
 
 ---
 
-## 14. Conclusion
+## 15. Conclusion
 
-The graph algorithm component successfully constructed two patient similarity networks, identified ten communities in each model, evaluated clinical outcome differences and compared the stability of community assignments.
+The graph algorithm component successfully constructed two patient similarity networks, identified ten communities in each model, evaluated clinical outcome differences, compared the stability of community assignments and performed centrality analysis.
 
 Both models demonstrated statistically significant differences in initial TACE response, progression and overall survival across their respective communities.
 
 The sensitivity analysis showed that these outcome associations persisted after adding BCLC and Child-Pugh indicators, while the community assignments retained moderate-to-considerable agreement with the primary model.
 
-The resulting similarity edges and patient community assignments have been exported for integration into the shared HCC-Graph database.
+Centrality analysis identified highly connected patients in both networks. Patient 368 ranked first in degree and weighted PageRank in both models, demonstrating a consistent structural position across the two similarity networks.
+
+The resulting similarity edges, patient community assignments, community outcome summaries, Kaplan–Meier figure and centrality results have been exported for reporting and integration into the shared HCC-Graph project.
 
 **Person 3 – Graph Algorithms: Technical contribution report.**
