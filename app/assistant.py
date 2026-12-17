@@ -1,3 +1,4 @@
+from pathlib import Path
 # Turns a plain-English question into Cypher with Gemini.
 import os
 import re
@@ -6,7 +7,7 @@ from google import genai
 from google.genai import types
 from neo4j import GraphDatabase
 
-ENV_PATH = r"C:\Users\rec\hcc-graph\.env"
+ENV_PATH = Path(__file__).resolve().parents[1] / ".env"  # .env in the repo root
 MODEL = "gemini-3.5-flash-lite"
 
 # ----------------------------------------
