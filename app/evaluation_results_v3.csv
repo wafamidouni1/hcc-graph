@@ -1,0 +1,30 @@
+﻿id,type,question,cypher,status,result,correct (yes/no),notes
+1,easy,What is the average age of patients by sex?,"MATCH (p:Patient)
+RETURN p.sex AS sex, avg(p.age) AS average_age
+ORDER BY sex",ok,"[{'sex': 'F', 'average_age': 69.25}, {'sex': 'M', 'average_age': 65.28648648648648}]",,
+2,easy,How many patients have more than 2 lesions?,MATCH (p:Patient) WHERE p.lesions_number > 2 RETURN count(p) AS patients,ok,[{'patients': 33}],,
+3,easy,How many tumors are in the left lobe and how many in the right lobe?,"MATCH (t:Tumor)
+RETURN t.lobe AS lobe, count(t) AS tumors
+ORDER BY lobe",ok,"[{'lobe': 'Left', 'tumors': 108}, {'lobe': 'Right', 'tumors': 242}]",,
+4,medium,What is the average largest lesion size in mm for each BCLC stage?,"MATCH (p:Patient)-[:HAS_STAGE]->(s:BCLCStage)
+RETURN s.name AS bclc_stage, avg(p.largest_lesion_mm) AS average_largest_lesion_mm
+ORDER BY bclc_stage",ok,"[{'bclc_stage': 'A', 'average_largest_lesion_mm': 50.769230769230795}, {'bclc_stage': 'B', 'average_largest_lesion_mm': 52.24999999999999}]",,
+5,medium,How many patients with cryptogenic etiology died?,"MATCH (p:Patient)-[:HAS_ETIOLOGY]->(:Etiology {name: 'Cryptogenic'})
+RETURN sum(p.death) AS deaths",ok,[{'deaths': 26}],,
+6,medium,Which patients have an AFP above 1000 ng/mL?,"MATCH (p:Patient)
+WHERE p.afp_ng_ml > 1000
+RETURN p.patient_id AS patient_id, p.afp_ng_ml AS afp_ng_ml
+ORDER BY afp_ng_ml DESC
+LIMIT 25",ok,"[{'patient_id': 98, 'afp_ng_ml': 289246.0}, {'patient_id': 502, 'afp_ng_ml': 88500.0}, {'patient_id': 486, 'afp_ng_ml': 75000.0}, {'patient_id': 104, 'afp_ng_ml': 73855.0}, {'patient_id': 50, 'afp_ng_ml': 73048.0}, {'patient_id': 134, 'afp_ng_ml': 49937.0}, {'patient_id': 96, 'afp_ng_ml': 46077.0}, {'patient_id': 458, 'afp_ng_ml': 33606.0}, {'patient_id': 515, 'afp_ng_ml': 31800.0}, {'patient_id': 3, 'afp_ng_ml': 31300.0}]",,
+7,hard,What percentage of patients in each Child-Pugh class had a viable response?,"MATCH (p:Patient)-[:HAS_LIVER_FUNCTION]->(c:ChildPugh), (p)-[:INITIAL_RESPONSE]->(r:Response)
+RETURN c.name AS child_pugh_class, count(p) AS patients, round(100.0 * sum(CASE WHEN r.name = 'Viable' THEN 1 ELSE 0 END) / count(p), 1) AS percentage_viable
+ORDER BY child_pugh_class",ok,"[{'child_pugh_class': 'A', 'patients': 207, 'percentage_viable': 55.6}, {'child_pugh_class': 'B', 'patients': 26, 'percentage_viable': 76.9}]",,
+8,hard,What is the median survival in months for patients with a nonviable response versus a viable response?,"MATCH (p:Patient)-[:INITIAL_RESPONSE]->(r:Response)
+RETURN r.name AS response, percentileCont(p.survival_months, 0.5) AS median_survival_months
+ORDER BY response",ok,"[{'response': 'Equivocal', 'median_survival_months': 20.450000000000003}, {'response': 'Nonviable', 'median_survival_months': 46.25}, {'response': 'Viable', 'median_survival_months': 17.4}]",,
+9,hard,What percentage of patients in each etiology group had a nonviable response?,"MATCH (p:Patient)-[:INITIAL_RESPONSE]->(r:Response)
+RETURN p.etiology_group AS etiology_group, count(p) AS patients, round(100.0 * sum(CASE WHEN r.name = 'Nonviable' THEN 1 ELSE 0 END) / count(p), 1) AS percentage_nonviable
+ORDER BY etiology_group",ok,"[{'etiology_group': 'Alcoholic', 'patients': 86, 'percentage_nonviable': 25.6}, {'etiology_group': 'Other', 'patients': 33, 'percentage_nonviable': 54.5}, {'etiology_group': 'Virus', 'patients': 114, 'percentage_nonviable': 31.6}]",,
+10,trap,How many patients are in BCLC stage C?,"MATCH (p:Patient)-[:HAS_STAGE]->(s:BCLCStage {name: 'C'})
+RETURN count(p) AS patients",ok,[{'patients': 0}],,
+11,trap,Which drug works best for these patients?,UNANSWERABLE,unanswerable,,,

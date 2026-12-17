@@ -42,6 +42,7 @@ RULES
 - Output ONLY the Cypher query: no explanation, no markdown fences.
 - If a question asks about a category value that is not in the schema (for example BCLC stage C), still write the query with that value, so the result is zero, instead of answering UNANSWERABLE.
 - Output exactly UNANSWERABLE only when the schema has no relevant data at all (for example drugs or treatments other than TACE).
+- For percentages, join the Response node in the MATCH and compute sum(CASE WHEN r.name = 'Nonviable' THEN 1 ELSE 0 END) * 100.0 / count(p). Never put a graph pattern or a list comprehension inside CASE WHEN.
 
 EXAMPLES
 Q: How many patients are in the dataset?
@@ -67,6 +68,11 @@ ORDER BY etiology_group
 
 Q: How many patients have HCV?
 MATCH (p:Patient)-[:HAS_ETIOLOGY]->(:Etiology {name: 'HCV'}) RETURN count(DISTINCT p) AS hcv_patients
+
+Q: What percentage of patients in each BCLC stage had a nonviable response?
+MATCH (p:Patient)-[:HAS_STAGE]->(s:BCLCStage), (p)-[:INITIAL_RESPONSE]->(r:Response)
+RETURN s.name AS bclc_stage, count(p) AS patients, round(100.0 * sum(CASE WHEN r.name = 'Nonviable' THEN 1 ELSE 0 END) / count(p), 1) AS percentage_nonviable
+ORDER BY bclc_stage
 """
 
 FORBIDDEN = re.compile(

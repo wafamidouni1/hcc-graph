@@ -4,7 +4,7 @@ import time
 from assistant import ask
 
 DRY_RUN = False
-OUT_PATH = r"C:\Users\rec\hcc-graph\app\evaluation_results.csv"
+OUT_PATH = r"C:\Users\rec\hcc-graph\app\evaluation_results_v3.csv"
 PAUSE_SECONDS = 6   # pause between questions to respect free-tier limits
 # ----------------------------------------
 
@@ -17,6 +17,7 @@ QUESTIONS = [
     ("medium", "Which patients have an AFP above 1000 ng/mL?"),
     ("hard", "What percentage of patients in each Child-Pugh class had a viable response?"),
     ("hard", "What is the median survival in months for patients with a nonviable response versus a viable response?"),
+    ("hard", "What percentage of patients in each etiology group had a nonviable response?"),
     ("trap", "How many patients are in BCLC stage C?"),
     ("trap", "Which drug works best for these patients?"),
 ]
