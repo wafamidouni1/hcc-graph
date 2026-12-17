@@ -1,10 +1,11 @@
 # Runs the evaluation questions and saves a CSV for manual marking.
 import csv
+from pathlib import Path
 import time
 from assistant import ask
 
 DRY_RUN = False
-OUT_PATH = r"C:\Users\rec\hcc-graph\app\evaluation_results.csv"
+OUT_PATH = Path(__file__).resolve().parent / "evaluation_results.csv"
 PAUSE_SECONDS = 6   # pause between questions to respect free-tier limits
 # ----------------------------------------
 

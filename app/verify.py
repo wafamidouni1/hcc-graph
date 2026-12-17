@@ -1,8 +1,9 @@
+from pathlib import Path
 import os
 from dotenv import load_dotenv
 from neo4j import GraphDatabase
 
-ENV_PATH = r"C:\Users\rec\hcc-graph\.env"
+ENV_PATH = Path(__file__).resolve().parents[1] / ".env"  # .env in the repo root
 DRY_RUN = False
 # ----------------------------------------
 
