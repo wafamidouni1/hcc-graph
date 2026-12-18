@@ -6,10 +6,10 @@ M2 Health AI team project. We model the WAW-TACE dataset (233 HCC patients treat
 
 | Role | Work | Main files |
 |---|---|---|
-| Person 1: data and graph | Cleaning, data dictionary, schema, loading into AuraDB, integration | `scripts/clean_data.py`, `data/data_dictionary.md`, `load/` |
-| Person 2: clinical analysis | Cypher queries, response and survival by clinical factors | `queries/clinical_analysis.cypher`, `scripts/*_analysis.py`, `results/clinical_results.md` |
-| Person 3: graph algorithms | Patient similarity (kNN), Louvain communities, outcomes per community, centrality | `algorithms/`, `PERSON3_REPORT.md`, `handover_person1/` |
-| Person 4: AI assistant | Streamlit + Gemini text-to-Cypher app and its evaluation | `app/`, `report/AI_assistant.md` |
+| Wafa: data and graph | Cleaning, data dictionary, schema, loading into AuraDB, integration | `scripts/clean_data.py`, `data/data_dictionary.md`, `load/` |
+| Aycha: clinical analysis | Cypher queries, response and survival by clinical factors | `queries/clinical_analysis.cypher`, `scripts/*_analysis.py`, `results/clinical_results.md` |
+| Leonardo: graph algorithms | Patient similarity (kNN), Louvain communities, outcomes per community, centrality | `algorithms/`, `PERSON3_REPORT.md`, `handover_person1/` |
+| Rectta and Wafa: AI assistant | Streamlit + Gemini text-to-Cypher app and its evaluation | `app/`, `report/AI_assistant.md` |
 
 ## Repo layout
 
